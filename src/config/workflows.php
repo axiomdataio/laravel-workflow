@@ -42,4 +42,7 @@ return [
             'class' => env('WORKFLOW_WEBHOOKS_CUSTOM_AUTH_CLASS', null),
         ],
     ],
+
+    // Path (on default filesystem disk) where JSON workflow definitions are stored for the interpreter
+    'definitions_path' => env('WORKFLOW_DEFINITIONS_PATH', 'workflows'),
 ];
